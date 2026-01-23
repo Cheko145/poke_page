@@ -14,7 +14,8 @@ Aplicación web desarrollada como prueba , utilizando las últimas tecnologías 
 * [x] Páginas de detalle estáticas generadas en el servidor (SSR/SSG).
 * [x] Colores de fondo dinámicos basados en el tipo de Pokémon.
 * [x] Optimización de imágenes con `next/image`.
-
+## Live Demo
+https://pokepagetrial.vercel.app/
 ## 📦 Instalación
 
 1.  Clonar el repositorio:
